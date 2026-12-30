@@ -1,0 +1,6 @@
+# The tool stores its history and cache in your user folder, not here.
+# These lines protect you if you ever point -DataDir at this folder.
+file-tool-data/
+history.csv
+names-cache.tsv
+*.lnk

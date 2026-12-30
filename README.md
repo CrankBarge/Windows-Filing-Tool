@@ -50,7 +50,7 @@ The first run reads all file names under the root and builds a cache. Later runs
 ## Limits
 
 - The word matching and suggestions are tuned for French and English file names.
-- `create-shortcut.ps1` has not been run on Windows yet. The same shortcut, made by a one-line command, worked.
+- `create-shortcut.ps1` and the tool, downloaded from this repo as a ZIP, worked on that same PC with a normal folder as root. A drive root such as `D:\` is not tested.
 - Tested on Windows 11 Home with Windows PowerShell 5.1, on one PC.
 - The filing logic was also tested on PowerShell 7.5 on Linux, with invented files.
 - Not tested: Windows 10, other PowerShell versions, other display scaling, very long paths, other languages.
